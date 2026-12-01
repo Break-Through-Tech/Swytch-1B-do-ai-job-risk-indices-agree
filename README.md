@@ -61,7 +61,7 @@ This project is part of the **Break Through Tech AI Studio** (Fall 2026), with *
 - **Eloundou et al. "GPTs are GPTs":** GPT-4 and human-rated LLM exposure (O*NET-SOC 2019, rolls up to 2018 SOC)
 - **Frey-Osborne:** probability of computerisation (2010 SOC codes)
 
-**Scope:** build one merged, crosswalked table keyed to six-digit 2018 SOC codes, run a rank-agreement analysis, build a consensus/contested table, model the drivers of disagreement with O*NET features, and write a findings memo. See [`Challenge-Project-Overview.md`](Challenge-Project-Overview.md) for the full brief.
+**Scope:** build one merged, crosswalked table keyed to six-digit 2018 SOC codes, run a rank-agreement analysis, build a consensus/contested table, model the drivers of disagreement with O*NET features, and write a findings memo. See [`Challenge-Project-Overview.md`](Challenge-Project-Overview.md) for the full brief, and [`docs/findings-memo.md`](docs/findings-memo.md) for the findings.
 
 **Why it matters:** AI-risk numbers are widely quoted but rarely checked against each other. If the indices disagree, relying on any single score in career advice could point people in the wrong direction.
 
@@ -93,6 +93,8 @@ Full column definitions and quirks are in [`data/DATA-DICTIONARY.md`](data/DATA-
 ---
 
 ## 📈 **Results & Key Findings**
+
+The full write-up for swytch is in [`docs/findings-memo.md`](docs/findings-memo.md): how far the three indices agree, why Frey-Osborne looks like a contradiction (it is education level), when a single AI-risk number is safe to show, and what the coverage gaps mean.
 
 **You might consider describing the following (as applicable):**
 
