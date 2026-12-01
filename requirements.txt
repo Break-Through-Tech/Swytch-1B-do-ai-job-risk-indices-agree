@@ -4,3 +4,6 @@ matplotlib
 pdfplumber
 
 scikit-learn
+
+# only needed to run keras_model.ipynb locally; Colab has Keras preinstalled
+tensorflow
